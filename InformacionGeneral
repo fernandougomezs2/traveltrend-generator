@@ -1,0 +1,24 @@
+Stack Tecnológico Final (Todo Gratuito)
+Table
+Componente	Herramienta	Costo	Función
+Interfaz	Streamlit	Gratis	App web que abre en navegador
+Tendencias	Serper	2,500 búsquedas/mes gratis	Datos reales de Google Trends
+Generación IA	Gemini API	60 requests/min gratis	Títulos, copies, carruseles, guiones
+Exportación	Google Docs API	Gratis	Crear documentos en Drive del cliente
+Hosting	Streamlit Cloud	Gratis	Link público: https://tutrend.streamlit.app
+Flujo de datos actualizado
+plain
+Copy
+Cliente abre app en navegador
+        ↓
+Selecciona país (México) y categoría (destinos, visas, tips)
+        ↓
+[BACKEND]
+Serper API → Google Trends data (5 tendencias reales)
+        ↓
+Gemini API → Genera contenido viral por cada tendencia
+        ↓
+[FRONTEND]
+Muestra: Título + Copy + Estructura carrusel + Guión reel + Hashtags
+        ↓
+Cliente copia o exporta a Google Doc
